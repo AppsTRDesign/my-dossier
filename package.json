@@ -1,0 +1,39 @@
+{
+  "name": "my-dossier",
+  "version": "0.2.0",
+  "description": "AI has a file on you. Read it. One local command turns your ChatGPT export and coding agent logs into a classified dossier about you.",
+  "type": "module",
+  "bin": {
+    "my-dossier": "bin/dossier.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.tr.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ai",
+    "privacy",
+    "chatgpt",
+    "claude-code",
+    "codex",
+    "agents",
+    "local-first"
+  ],
+  "license": "MIT",
+  "author": "AppsTRDesign",
+  "homepage": "https://github.com/AppsTRDesign/my-dossier#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AppsTRDesign/my-dossier.git"
+  },
+  "bugs": "https://github.com/AppsTRDesign/my-dossier/issues"
+}
